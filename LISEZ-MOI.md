@@ -56,7 +56,7 @@ Application native légère (Tauri 2 : cœur Rust + interface React), données s
 ## Lancement
 
 ```bash
-cd "Tips Commands"
+cd TipsCommands
 npm install
 npm run tauri dev
 ```
@@ -139,10 +139,6 @@ Tips Commands/
 ├── LICENSE               GNU AGPL-3.0
 └── README.md / LISEZ-MOI.md   Documentation (anglais / français)
 ```
-
-`Tips Commands.app`, à côté du dossier du projet, est une copie prête à l'emploi de l'application : glissez-la dans `/Applications`
-(elle n'est **pas signée** : clic droit ▸ **Ouvrir** la première fois). Pour en produire une nouvelle,
-voir [Lancement](#lancement).
 
 ## Dépannage
 

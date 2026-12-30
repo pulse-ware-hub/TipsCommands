@@ -56,7 +56,7 @@ A lightweight native app (Tauri 2: Rust core + React interface) that stores your
 ## Getting started
 
 ```bash
-cd "Tips Commands"
+cd TipsCommands
 npm install
 npm run tauri dev
 ```
@@ -139,10 +139,6 @@ Tips Commands/
 ├── LICENSE               GNU AGPL-3.0
 └── README.md / LISEZ-MOI.md   Documentation (English / French)
 ```
-
-`Tips Commands.app`, next to the project folder, is a ready-to-use copy of the application: drag it into `/Applications`
-(it is **not signed**: right-click ▸ **Open** the first time). To build a fresh one yourself, see
-[Getting started](#getting-started).
 
 ## Troubleshooting
 
