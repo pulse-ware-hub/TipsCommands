@@ -1,3 +1,4 @@
+import { ColumnResizer } from "./ColumnResizer";
 import { Fragment, forwardRef, useState } from "react";
 import type { Folder, PromptSummary, Selection } from "../types";
 import { DEFAULT_FOLDER_ID, toolInfo } from "../types";
@@ -201,6 +202,7 @@ export const PromptList = forwardRef<HTMLInputElement, Props>(function PromptLis
         ))}
       </div>
       {menu && <ContextMenu {...menu} onClose={() => setMenu(null)} />}
+      <ColumnResizer column="list" />
     </section>
   );
 });

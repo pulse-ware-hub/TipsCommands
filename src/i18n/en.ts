@@ -179,6 +179,7 @@ export const en: Record<Key, string> = {
   "pane.showSidebar": "Show sidebar (⌥⌘S)",
   "pane.hideList": "Hide command list (⌥⌘L)",
   "pane.showList": "Show command list (⌥⌘L)",
+  "app.resizeColumn": "Drag to resize (double-click: default width)",
   "app.pickHint": "Select a command or create a new one.",
   "app.newPrompt": "New command",
   "app.newFolderName": "New folder",

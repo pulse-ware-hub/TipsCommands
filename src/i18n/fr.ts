@@ -194,6 +194,7 @@ export const fr = {
   "pane.showSidebar": "Afficher la barre latérale (⌥⌘S)",
   "pane.hideList": "Masquer la liste des commandes (⌥⌘L)",
   "pane.showList": "Afficher la liste des commandes (⌥⌘L)",
+  "app.resizeColumn": "Glisser pour changer la largeur (double-clic : largeur par défaut)",
 
   // ── Application (messages, boîtes de dialogue)
   "app.pickHint": "Sélectionnez une commande ou créez-en une nouvelle.",

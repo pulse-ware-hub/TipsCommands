@@ -1,3 +1,4 @@
+import { ColumnResizer } from "./ColumnResizer";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Counts, Folder, Selection } from "../types";
 import { DEFAULT_FOLDER_ID, tools } from "../types";
@@ -397,6 +398,7 @@ export function Sidebar(props: Props) {
         </button>
       </div>
       {menu && <ContextMenu {...menu} onClose={() => setMenu(null)} />}
+      <ColumnResizer column="sidebar" />
     </aside>
   );
 }

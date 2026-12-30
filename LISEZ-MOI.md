@@ -40,6 +40,7 @@ Application native légère (Tauri 2 : cœur Rust + interface React), données s
 - **Palette globale** `⌥⌘P` : cherchez une commande et collez-la directement dans le Terminal (ou toute autre application).
 - **Assistance IA** (Claude ou Gemini) : améliorer, corriger, simplifier, commenter, passer en multi-lignes,
   rendre portable macOS / Linux, sécuriser.
+- **Colonnes** redimensionnables (glissez leur bord, double-clic pour la largeur par défaut) et repliables.
 - Export **Markdown**, **CSV** et **JSON** (sauvegarde complète) ; import JSON.
 - Interface en **français** et en **anglais** (langue du Mac par défaut, modifiable en bas de la barre latérale).
 - Thème clair/sombre automatique.

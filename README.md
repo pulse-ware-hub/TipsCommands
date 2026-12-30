@@ -40,6 +40,7 @@ A lightweight native app (Tauri 2: Rust core + React interface) that stores your
 - **Global palette** `⌥⌘P`: search a command and paste it straight into the Terminal (or any application).
 - **AI assistance** (Claude or Gemini): improve, fix, simplify, comment, split over several lines,
   make portable between macOS and Linux, make safer.
+- Resizable **columns** (drag their edge, double-click for the default width), which can also be collapsed.
 - **Markdown**, **CSV** and **JSON** export (full backup); JSON import.
 - **French** and **English** interface (follows the Mac's language by default; switchable at the bottom of the sidebar).
 - Automatic light/dark theme.

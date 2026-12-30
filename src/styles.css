@@ -48,10 +48,11 @@ textarea, input { user-select: text; -webkit-user-select: text; }
 .muted { color: var(--muted); }
 .spacer { flex: 1; }
 
-.app { display: grid; grid-template-columns: 250px 310px 1fr; height: 100%; }
+/* Les deux colonnes de gauche se redimensionnent (ColumnResizer) ; elles cèdent de la place si la fenêtre est étroite. */
+.app { display: grid; grid-template-columns: minmax(0, var(--sidebar-width, 250px)) minmax(0, var(--list-width, 310px)) minmax(360px, 1fr); height: 100%; }
 /* Colonnes repliables : un élément masqué sort de la grille, on redéfinit donc les colonnes. */
-.app.no-sidebar { grid-template-columns: 310px 1fr; }
-.app.no-list { grid-template-columns: 250px 1fr; }
+.app.no-sidebar { grid-template-columns: minmax(0, var(--list-width, 310px)) minmax(360px, 1fr); }
+.app.no-list { grid-template-columns: minmax(0, var(--sidebar-width, 250px)) minmax(360px, 1fr); }
 .app.no-sidebar.no-list { grid-template-columns: 1fr; }
 .app.no-sidebar .sidebar, .app.no-list .list-pane { display: none; }
 /* Bande haute de chaque volet (à hauteur des pastilles rouge/jaune/vert) : elle porte les boutons de repli. */
@@ -71,6 +72,9 @@ textarea, input { user-select: text; -webkit-user-select: text; }
 /* Zone de glisser la fenêtre (barre de titre masquée) */
 .drag-region { position: absolute; top: 0; left: 0; right: 0; height: 38px; z-index: 5; }
 .sidebar, .list-pane, .editor-pane { position: relative; min-width: 0; min-height: 0; }
+
+.col-resizer { position: absolute; top: 0; bottom: 0; right: 0; width: 6px; z-index: 8; cursor: col-resize; touch-action: none; outline: none; }
+.col-resizer:hover, .col-resizer:active, .col-resizer:focus-visible { background: var(--accent); opacity: 0.55; }
 
 /* ── Barre latérale ── */
 .sidebar {
